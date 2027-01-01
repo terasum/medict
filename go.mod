@@ -20,7 +20,7 @@ require (
 	github.com/spf13/viper v1.10.1
 	github.com/syndtr/goleveldb v1.0.0
 	go.etcd.io/etcd/client/pkg/v3 v3.5.1
-	golang.org/x/text v0.37.0
+	golang.org/x/text v0.39.0
 	modernc.org/sqlite v1.53.0
 )
 
